@@ -1,0 +1,22 @@
+
+
+.container{
+    display: flex;
+    /* position: relative; */
+}
+
+.div{
+
+    width: 40px;
+    height: 40px;
+    margin: 4px;
+    border: 1px solid blue;
+    background-color: yellow;
+}
+
+.div1{
+    position: fixed;
+    background-color: red;
+    top:-30px;
+    right:-20px
+}
